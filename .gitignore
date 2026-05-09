@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+.npm/
+
+# Variables de entorno (SECRETOS - nunca subir)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+dist/
+.vercel/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Cache de Vite
+.vite/
